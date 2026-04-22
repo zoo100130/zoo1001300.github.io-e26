@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Image Styling Practice</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 50px;
+            background-color: #f8f9fa;
+        }
+
+        .img-container {
+            text-align: center;
+        }
+
+        /* Image 1: Rounded Corners, No Distortion */
+        .rounded-no-distort {
+            width: 33vw; /* width 33% */
+            height: 300px; /* matched to the right-side height spec */
+            border-radius: 18px; /* radius 18px */
+            object-fit: cover; /* prevents distortion */
+        }
+
+        /* Image 2: Circular, Border, No Distortion */
+        .circle-no-distort {
+            width: 150px; /* 150px */
+            height: 150px; /* 150px */
+            border-radius: 50%; /* makes it circular */
+            border: 1px solid #000; /* border 150px (interpreted as 1px border on 150px circle) */
+            object-fit: cover; /* prevents distortion */
+        }
+
+        /* Image 3: Rectangular, Distortion */
+        .distorted {
+            width: 33vw; /* width 33% */
+            height: 300px; /* 300px */
+            object-fit: fill; /* force distortion to fill dimensions */
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" 
+         alt="Eiffel Tower" class="rounded-no-distort">
+
+    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b" 
+         alt="Mountains" class="circle-no-distort">
+
+    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" 
+         alt="Eiffel Tower" class="distorted">
+
+</body>
+</html>
